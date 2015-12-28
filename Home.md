@@ -1,1 +1,3 @@
-Welcome to the BasketballRosterManager wiki!
+Basketball Roster Manager is a Windows desktop application written in C# that is made for use by public address announcers during basketball games, which can replace paper rosters and hand-written notes to keep up with fouls, among other helpful features.
+
+Please see the [quick start guide](https://github.com/JoshuaCarroll/BasketballRosterManager/wiki/Quick-start-guide) for instructions on using the program.

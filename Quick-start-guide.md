@@ -11,7 +11,7 @@ Upon initial execution the program will create a new local database in the user'
 - Varsity - girls
 
 # Data entry
-Select or create a league from the League menu option, then select or create the home and away teams from the appropriate drop-down lists. The form is set up in such a way so that you don't have to use the mouse entering players' jersey numbers and names, making entry a little bit easier. In order to move to the next field press the TAB key; this will move from jersey number to name to jersey number and so on.
+Select or create a league from the League menu option, then select or create the home and away teams from the appropriate drop-down lists. The form is set up in such a way so that you don't have to use the mouse while entering players' jersey numbers and names, making data entry a little bit easier. In order to move to the next field press the TAB key; this will move from jersey number to name to jersey number and so on.
 
 # Game-time operation
 There are several features that make game-time operation easier.

@@ -39,4 +39,4 @@ When reading a map it is always best to orient the map - that is, to rotate the 
 Note: The rosters will automatically switch sides when the game period is changed.
 
 ## Active players
-Some announcers only introduce players the first time they enter the game. To that end, one can click the **_In_** check-box. 
+Some announcers only introduce players the first time they enter the game. To that end, one can click the **_In_** check-box when a player enters the game for the first time.
